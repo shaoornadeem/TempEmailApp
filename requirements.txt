@@ -1,0 +1,10 @@
+pystray>=0.19.5
+Pillow>=10.0.0
+requests>=2.31.0
+urllib3>=2.0.0
+keyboard>=0.13.5
+pyperclip>=1.8.2
+uiautomation>=2.0.20
+customtkinter>=5.2.0
+pyinstaller>=6.0.0
+

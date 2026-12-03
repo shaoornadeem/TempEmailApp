@@ -1,0 +1,26 @@
+# Build & Distribution
+build/
+dist/
+distribution/
+*.exe
+
+# Tests / local PII
+test_suite.py
+.test_config*/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Logs & runtime
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
